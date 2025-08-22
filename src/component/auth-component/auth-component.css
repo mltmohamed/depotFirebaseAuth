@@ -1,0 +1,82 @@
+/* Container to center all elements */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Styling for the input fields */
+input[type="text"] {
+  display: block;
+  width: 300px;
+  padding: 12px 16px;
+  margin: 10px 0;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+}
+
+input[type="text"]::placeholder {
+  color: #9ca3af;
+}
+
+/* Styling for buttons */
+button {
+  padding: 12px 24px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Specific styling for the register button (mat-button) */
+button[mat-button] {
+  background-color: #3b82f6;
+  color: white;
+}
+
+button[mat-button]:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Styling for the login button */
+button:nth-child(2) {
+  background-color: #10b981;
+  color: white;
+}
+
+button:nth-child(2):hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+}
+
+/* Styling for the logout button */
+button:nth-child(3) {
+  background-color: #ef4444;
+  color: white;
+}
+
+button:nth-child(3):hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Ensure buttons are aligned properly */
+button {
+  display: inline-block;
+}
